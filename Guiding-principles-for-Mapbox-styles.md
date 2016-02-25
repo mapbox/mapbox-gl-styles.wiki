@@ -1,7 +1,3 @@
-# Guiding principles for Mapbox styles
-
---
-
 ## Style name
 
 Description of style. What is its purpose and defining characteristics?
