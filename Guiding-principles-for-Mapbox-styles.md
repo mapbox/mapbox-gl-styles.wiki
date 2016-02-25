@@ -51,7 +51,7 @@ TODO @nickidlugash
 
 Subtle light/dark backdrop for data visualizations.
 
-TODO @xrwang / @andreasvidlakis?
+TODO @xrwang / @andreasviglakis?
 
 ---
 
@@ -67,5 +67,5 @@ TODO
 
 A versatile style, with emphasis on road networks and public transit.
 
-TODO @peteriu
+TODO @peterliu
 
